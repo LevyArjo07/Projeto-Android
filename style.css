@@ -39,8 +39,12 @@ header{
     padding-top: 10px;
     background-image: linear-gradient(to bottom, var(--cor3) , var(--cor4));
     box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.555);
-    min-width: 50rem;
+    min-width: 34.5rem;
     width: 100%;
+
+    text-align: center;
+    justify-content: center;
+    align-items: center;
 }
 header > h1{
     text-align: center;
@@ -164,7 +168,7 @@ main > .container{
 footer{
     background-color: var(--cor5);
     width: 100%;
-    min-width: 50rem;
+    min-width: 34.5rem;
 }
 footer > p{
     padding: 10px;
